@@ -24,6 +24,6 @@
         }
     %>
     </ul>
-    <p>Nombre total d'étudiants admis : <%= nbAdmis %></p>
+    <p> <strong>Nombre total d'etudiants admis : <%= nbAdmis %> </strong></p>
 </body>
 </html>
